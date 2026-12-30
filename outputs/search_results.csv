@@ -1,0 +1,5 @@
+case_id,query,expected_topic,highest_scoring_result,score,should_display,actual_display,result
+Q1,I need a workshop to build predictive AI models,Building Machine Learning Models,Building Machine Learning Models,0.5636,True,True,PASS
+Q2,How can I keep a computer network safe from attacks?,Cybersecurity Essentials,Cybersecurity Essentials,0.1562,True,True,PASS
+Q3,Teach me to create graphs and visual reports from data,Data Visualization with Python,Data Visualization with Python,0.462,True,True,PASS
+Q4,What is the best recipe for mango pickle?,No workshop should match,Python for Data Analysis,0.0,False,False,PASS

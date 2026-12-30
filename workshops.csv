@@ -1,0 +1,9 @@
+id,title,category,date,description
+W01,Python for Data Analysis,Programming,2027-01-12,"Learn Python basics, pandas dataframes, data cleaning, and exploratory analysis using practical datasets."
+W02,Building Machine Learning Models,Artificial Intelligence,2027-01-15,"Train classification and regression models, prepare features, evaluate accuracy, and avoid overfitting."
+W03,Cloud Computing Fundamentals,Cloud,2027-01-18,"Understand cloud services, virtual machines, storage, deployment, and scalable infrastructure."
+W04,Cybersecurity Essentials,Security,2027-01-20,"Explore network safety, threat detection, password protection, and secure application practices."
+W05,Data Visualization with Python,Data Science,2027-01-22,"Create charts and dashboards with matplotlib, communicate patterns, and present data insights."
+W06,Natural Language Processing,Artificial Intelligence,2027-01-25,"Process human language, tokenize text, represent meaning, and build text classification applications."
+W07,Web Development with Flask,Web Development,2027-01-28,"Build web applications, create routes and APIs, handle forms, and connect a database using Flask."
+W08,DevOps and Continuous Delivery,DevOps,2027-02-02,"Automate software delivery with version control, CI pipelines, containers, and deployment workflows."
